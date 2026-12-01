@@ -22,8 +22,8 @@ Navegação: FlyoutPage, TabbedPage, NavigationPage e página modal ContentPage.
 CRUD de tarefas e categorias, validação, filtro em tempo real, confirmação de exclusão, três tabelas e MVVM.
 
 IMPORTANTE
-Projeto preparado para Android com .NET 10 e Visual Studio 2026.
-Não foi possível compilar no ambiente de criação, porque o SDK do .NET MAUI não está instalado aqui.
-É necessário abrir e compilar no Visual Studio, corrigir eventuais erros de ambiente e testar no aparelho antes de entregar.
-Os prints reais para a documentação precisam ser capturados com o aplicativo rodando.
-A entrega pede PDF com descrição e prints e código-fonte via GitHub ou ZIP.
+Projeto para Android com .NET 10.
+O APK é gerado automaticamente pelo GitHub Actions (aba Actions, workflow "Gerar APK").
+O aplicativo foi instalado e testado em um celular Android físico.
+Documentação com descrição, prints de todas as telas e diagrama ER: Trabalho_Final_Minha_Agenda.pdf
+Vídeo de demonstração: ver Video_Demonstracao.md
